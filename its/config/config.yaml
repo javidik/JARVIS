@@ -1,0 +1,18 @@
+exchange_name: paper
+sandbox: true
+market_data_source: exchange
+market_data_base_url: ''
+market_data_timeout_seconds: 10
+symbols: [BTCUSDT, ETHUSDT]
+timeframes: [15m, 1h, 4h]
+score_threshold: 90
+score_weights:
+  trend: 20
+  sweep: 20
+  bos: 15
+  fvg: 15
+  volume: 10
+  atr: 10
+  rr: 10
+  session: 10
+account_equity: '10000'
